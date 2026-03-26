@@ -32,8 +32,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # environment variables
-.env
-.env.*
 !.env.example
 
 # easy way to create temporary local-only files and folders
@@ -53,3 +51,7 @@ src/contracts/*
 
 # test coverage
 coverage/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
